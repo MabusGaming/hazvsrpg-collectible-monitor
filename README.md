@@ -39,7 +39,7 @@ The tracker sums **every** `.txt` file in `source-text-files/`, so you can add a
 ## Setup
 
 ### 1. Put the folder somewhere it can stay
-Copy the whole `calculate-percentage` folder to your PC. Keep all the files together — don't separate them. It can live anywhere (Desktop is fine).
+Download/copy the whole project folder to your PC. Keep all the files together — don't separate them. It can live anywhere (Desktop is fine).
 
 ### 2. Add one text file per collectible type
 Open the `source-text-files` folder and make **one `.txt` file for each category** you're tracking, for example:
